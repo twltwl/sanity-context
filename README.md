@@ -23,8 +23,8 @@ The selected context is stored in `localStorage` and made available to any part 
 npm install sanity-context
 ```
 
-Requires Sanity Studio v6 and React 19. Studios on v3/v4 should stay on `0.2.x` — see
-[Migrating from 0.2.x](#migrating-from-02x).
+Requires Sanity Studio 6.27 or later (or v7) and React 19.2.2 or later. Studios on v3/v4
+should stay on `0.2.x` — see [Migrating from 0.2.x](#migrating-from-02x).
 
 ## Basic usage
 

@@ -5,8 +5,7 @@
     "target": "esnext",
     "module": "preserve",
     // pkg-utils reads the JSX transform from this file, so "preserve" would emit raw JSX into
-    // dist/index.js and break every consumer. plugin-kit's verify-package insists on "preserve"
-    // here, which is why its tsconfig check is disabled in package.json — see the comment there.
+    // dist/index.js and break every consumer.
     "jsx": "react-jsx",
     "rootDir": ".",
     "outDir": "dist",
